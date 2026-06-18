@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="demo">
+        
+        <button onclick="listitems()">Create </button>
+
+        <ul>
+            <li>one <button onclick="Deleteitem(event)">Delete</button></li>
+
+        </ul>
+        
+    </div>
+    
+
+
+    <script>
+        var div = document.getElementById("demo")
+
+
+
+        function Event_handle(event){
+
+            console.log(event)
+
+        }
+
+        function listitems(){
+
+            var list = document.createElement("li");
+            list.innerHTML="<button onclick='Deleteitem(event)'>"
+        }
+
+
+        function Deleteitem(event){
+
+            event.target.parentElement.remove();
+            
+        }
+    </script>
+</body>
+</html>

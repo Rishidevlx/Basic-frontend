@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- <h1>one</h1>
+    <h1>two</h1>
+    <h1>three</h1>
+    <h1>four</h1>
+    <h1>five</h1> -->
+<!-- 
+    <h1 class="heading">one</h1>
+    <h1 class="heading">two</h1>
+    <h1 class="heading">three</h1>
+    <h1 class="heading">four</h1>
+    <h1 class="heading">five</h1> -->
+
+    <!-- <h1 id="heading">one</h1>
+    <h1 id="heading">two</h1>
+    <h1 id="heading">three</h1> -->
+    <h1 id="one">one</h1>
+    <h1>two</h1>
+
+    <!-- <button onclick="namechange()"> Click to change </button> -->
+
+    <button onclick="tagCreater()">Click to welcome</button>
+
+    <script>
+        // var newtag = document.createElement("h1");
+        // newtag.innerText="Three"
+        // document.body.append(newtag);
+
+        // var onetage = document.getElementById("one");
+        // onetage.innerText="Zero"
+        
+        function namechange(){
+            var nametag = document.getElementById("one");
+            nametag.innerText="three";
+        }
+
+        function tagCreater(){
+            var newtage = document.createElement("h1");
+            newtage.innerText = "Welcome to nextSkill"
+            console.log(newtage)
+            document.body.append(newtage);
+        }
+
+
+    </script>
+    <!-- <script src="./test.js"></script> -->
+</body>
+</html>

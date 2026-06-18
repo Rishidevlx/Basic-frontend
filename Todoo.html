@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            background-color: rgb(125, 125, 197);
+        }
+
+        input{
+            padding: 7px;
+            border-radius: 7px;
+
+        }
+
+        button{
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        li{
+            list-style: none;
+            color: white;
+            font-size: larger;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <input type="text" id="input">
+    <button onclick="additems()">Add items</button>
+
+    <ul id="ul">
+
+        <li>One <button onclick="deleteitem(event)">Delete</button></li>
+        
+    </ul>
+
+    <script>
+        var input = document.getElementById("input");
+        console.log(input);
+
+        console.log(document);
+
+        function additems(){
+
+           var list  = document.createElement("li");
+           list.innerHTML = input.value + "<button onclick='deleteitem(event)'>Delete</button>"
+           ul.append(list);
+        }
+
+        function deleteitem(event){
+            event.target.parentElement.remove();
+        }
+    </script>
+
+</body>
+</html>
